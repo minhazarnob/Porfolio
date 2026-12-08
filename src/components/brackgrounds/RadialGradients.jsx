@@ -1,4 +1,3 @@
-import React from 'react';
 
 const RadialGradients = ({variant = "hero", gradients=[]}) => {
     const variants = {

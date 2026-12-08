@@ -4,6 +4,7 @@ import project5 from "../assets/images/projects/project5.jpg";
 import project6 from "../assets/images/projects/project6.jpg";
 import project4 from "../assets/images/projects/project4.jpg";
 import project8 from "../assets/images/projects/project8.avif";
+import project11 from "../assets/images/projects/project11.webp"
 
 export const projects = [
     {
@@ -56,8 +57,19 @@ export const projects = [
         image: project8,
         category: "Fullstack project",
         technologies: ["React","Django","MongoDB","Stripe"],
-        demoUrl: "https://timetoprogrma.com/projects",
-        githubUrl:"https://github.com"
+        demoUrl: "https://promptify-app-frontend-klyk-phi.vercel.app/",
+        githubUrl:"https://github.com/minhazarnob/Promptify_app_frontend"
+
+    },
+    {
+        id: 6,
+        title: "Dental Clinic Management",
+        description: "A dental clinic management website that streamlines appointments, patient records, billing, and treatment tracking in one secure, easy-to-use platform.",
+        image: project11,
+        category: "Backend project",
+        technologies: ["React","Django","MongoDB","Stripe"],
+        demoUrl: "https://dental-clinic-management-08rq.onrender.com/",
+        githubUrl:"https://github.com/minhazarnob/Dental-Clinic-Management"
 
     },
 ];
